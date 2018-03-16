@@ -13,6 +13,8 @@ N -> B = Turns on lines/geometry
 N -> G =  Turns on lines
 T = scale
 
+alt/option = Rotate around scene
+
 Repeating w/ Instances + Duplicate
 
 Instance - Copy of an object. Linked to original. 
